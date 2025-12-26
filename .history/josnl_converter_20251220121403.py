@@ -1,7 +1,0 @@
-import json 
-import pandas as pd 
-
-file_path = "data\dataset_instagram-hashtag-scraper-task_2025-11-27_18-35-33-394 (1).jsonl"
-
-records = []
-with open()
